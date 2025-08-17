@@ -1,0 +1,60 @@
+{
+  "logo": {
+    "name": "DượcSĩThư.Com",
+    "badge": "Global"
+  },
+  "navigation": {
+    "main": [
+      {
+        "href": "/",
+        "label": "Trang chủ"
+      },
+      {
+        "href": "/products",
+        "label": "Sản phẩm"
+      },
+      {
+        "href": "/services",
+        "label": "Dịch vụ",
+        "submenu": [
+          {
+            "href": "/services/clinical-pharmacy",
+            "label": "Dược phẩm lâm sàng",
+            "description": "Tư vấn thuốc và đánh giá tương tác dược phẩm"
+          },
+          {
+            "href": "/services/content-writing",
+            "label": "Viết nội dung y tế",
+            "description": "Nội dung y tế dựa trên bằng chứng khoa học"
+          }
+        ]
+      },
+      {
+        "href": "/portfolio",
+        "label": "Portfolio"
+      },
+      {
+        "href": "/blog",
+        "label": "Blog"
+      },
+      {
+        "href": "/about",
+        "label": "Về chúng tôi"
+      },
+      {
+        "href": "/contact",
+        "label": "Liên hệ"
+      }
+    ]
+  },
+  "actions": {
+    "primary": {
+      "href": "/contact",
+      "label": "Tư vấn miễn phí"
+    },
+    "secondary": {
+      "href": "/contact/consultation",
+      "label": "Đặt lịch"
+    }
+  }
+}

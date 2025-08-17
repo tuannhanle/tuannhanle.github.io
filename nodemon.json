@@ -1,0 +1,22 @@
+{
+  "watch": [
+    "pages",
+    "components", 
+    "app",
+    "src",
+    "lib",
+    "utils",
+    "*.js",
+    "*.ts",
+    "*.tsx"
+  ],
+  "ext": "js,ts,tsx,json",
+  "ignore": [
+    "node_modules",
+    ".next",
+    ".git",
+    "dist",
+    "build"
+  ],
+  "delay": 1000
+}

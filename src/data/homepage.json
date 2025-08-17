@@ -1,0 +1,275 @@
+{
+  "hero": {
+    "badge": "🏥 Dịch vụ y tế toàn cầu",
+    "title": "DượcSĩThư.Com",
+    "subtitle": "Kết nối khoa học với truyền thông y tế",
+    "description": "Dịch vụ dược phẩm lâm sàng chuyên nghiệp và viết nội dung y tế dựa trên bằng chứng cho thị trường y tế toàn cầu.",
+    "cta": {
+      "primary": "Tư vấn miễn phí",
+      "secondary": "Xem portfolio"
+    },
+    "stats": [
+      {
+        "number": "500+",
+        "label": "Dự án thành công"
+      },
+      {
+        "number": "50+",
+        "label": "Quốc gia"
+      },
+      {
+        "number": "99%",
+        "label": "Khách hàng hài lòng"
+      },
+      {
+        "number": "24/7",
+        "label": "Hỗ trợ"
+      }
+    ]
+  },
+  "services": {
+    "badge": "🌍 Dịch vụ của chúng tôi",
+    "title": "Dịch vụ chuyên nghiệp",
+    "subtitle": "cho thị trường y tế toàn cầu",
+    "description": "Chúng tôi cung cấp dịch vụ dược phẩm lâm sàng và viết nội dung y tế chuyên nghiệp, kết nối khoa học với truyền thông cho thị trường y tế toàn cầu.",
+    "items": [
+      {
+        "name": "Dược phẩm lâm sàng",
+        "icon": "💊",
+        "color": "bg-[#3B82F6]",
+        "projects": "200+",
+        "description": "Tư vấn thuốc và đánh giá tương tác dược phẩm"
+      },
+      {
+        "name": "Viết nội dung y tế",
+        "icon": "✍️",
+        "color": "bg-cyan-500",
+        "projects": "150+",
+        "description": "Nội dung y tế dựa trên bằng chứng khoa học"
+      },
+      {
+        "name": "Tài liệu lâm sàng",
+        "icon": "📋",
+        "color": "bg-cyan-500",
+        "projects": "100+",
+        "description": "Hướng dẫn điều trị và tài liệu y tế"
+      },
+      {
+        "name": "Giáo dục bệnh nhân",
+        "icon": "📚",
+        "color": "bg-[#8B5CF6]",
+        "projects": "80+",
+        "description": "Tài liệu giáo dục bệnh nhân đa ngôn ngữ"
+      },
+      {
+        "name": "Nghiên cứu dược phẩm",
+        "icon": "🔬",
+        "color": "bg-[#EF4444]",
+        "projects": "50+",
+        "description": "Nghiên cứu và phát triển dược phẩm mới"
+      },
+      {
+        "name": "Tư vấn quốc tế",
+        "icon": "🌐",
+        "color": "bg-[#06B6D4]",
+        "projects": "120+",
+        "description": "Tư vấn dược phẩm cho thị trường quốc tế"
+      }
+    ]
+  },
+  "experts": {
+    "badge": "👨‍⚕️ Đội ngũ chuyên gia",
+    "title": "Introduce You to",
+    "subtitle": "Our Experts",
+    "description": "Đội ngũ bác sĩ chuyên khoa giàu kinh nghiệm, tận tâm với nghề và luôn cập nhật những tiến bộ mới nhất trong y học.",
+    "doctors": [
+      {
+        "name": "Dr. Sarah Johnson, MD",
+        "specialty": "Tim mạch",
+        "experience": "15+ năm",
+        "avatar": "👩‍⚕️",
+        "rating": 4.9,
+        "reviews": 158,
+        "education": "Harvard Medical School"
+      },
+      {
+        "name": "Dr. Michael Chen, MD",
+        "specialty": "Thần kinh",
+        "experience": "12+ năm",
+        "avatar": "👨‍⚕️",
+        "rating": 4.8,
+        "reviews": 142,
+        "education": "Johns Hopkins University"
+      },
+      {
+        "name": "Dr. Emily Rodriguez, MD",
+        "specialty": "Nhi khoa",
+        "experience": "10+ năm",
+        "avatar": "👩‍⚕️",
+        "rating": 5.0,
+        "reviews": 203,
+        "education": "Stanford Medical School"
+      }
+    ]
+  },
+  "appointment": {
+    "badge": "📅 Đặt lịch khám",
+    "title": "ĐẶT LỊCH",
+    "subtitle": "Khám bệnh",
+    "description": "Đặt lịch khám với bác sĩ chuyên khoa hàng đầu. Chúng tôi cam kết cung cấp dịch vụ y tế chất lượng cao với thời gian phục vụ linh hoạt.",
+    "contact": [
+      {
+        "type": "Hotline",
+        "value": "0123 456 789",
+        "icon": "Phone"
+      },
+      {
+        "type": "Email",
+        "value": "info@prohealth.com",
+        "icon": "Mail"
+      },
+      {
+        "type": "Địa chỉ",
+        "value": "123 Đường ABC, Quận 1, TP.HCM",
+        "icon": "MapPin"
+      }
+    ],
+    "form": {
+      "title": "Đặt lịch khám bệnh",
+      "description": "Điền thông tin để đặt lịch khám với bác sĩ chuyên khoa",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Họ và tên *",
+          "placeholder": "Nhập họ và tên đầy đủ",
+          "type": "text"
+        },
+        {
+          "name": "phone",
+          "label": "Số điện thoại *",
+          "placeholder": "0123 456 789",
+          "type": "tel"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "placeholder": "email@example.com",
+          "type": "email"
+        },
+        {
+          "name": "age",
+          "label": "Tuổi",
+          "placeholder": "25",
+          "type": "number"
+        }
+      ],
+      "departments": [
+        "Tim mạch",
+        "Thần kinh",
+        "Nhi khoa",
+        "Chấn thương",
+        "Da liễu"
+      ]
+    }
+  },
+  "awards": {
+    "badge": "🏆 Thành tựu & Giải thưởng",
+    "title": "Awards & Recognition",
+    "description": "Những giải thưởng và chứng nhận chất lượng quốc tế chứng minh cam kết của chúng tôi trong việc cung cấp dịch vụ y tế xuất sắc.",
+    "items": [
+      {
+        "title": "Healthgrades National Best Hospital",
+        "icon": "🏆",
+        "description": "Giải thưởng bệnh viện tốt nhất quốc gia về chất lượng lâm sàng và an toàn bệnh nhân",
+        "year": "2023"
+      },
+      {
+        "title": "Joint Commission Accreditation",
+        "icon": "⭐",
+        "description": "Chứng nhận chất lượng quốc tế về tiêu chuẩn chăm sóc sức khỏe và an toàn",
+        "year": "2023"
+      },
+      {
+        "title": "Patient Safety Excellence Award",
+        "icon": "🛡️",
+        "description": "Giải thưởng xuất sắc về an toàn bệnh nhân và phòng ngừa lỗi y khoa",
+        "year": "2022"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Một số đánh giá",
+    "items": [
+      {
+        "name": "Sarah Johnson",
+        "avatar": "SJ",
+        "rating": 5,
+        "review": "Dịch vụ tuyệt vời! Bác sĩ rất tận tâm và chuyên nghiệp."
+      },
+      {
+        "name": "Michael Chen",
+        "avatar": "MC",
+        "rating": 5,
+        "review": "Cơ sở vật chất hiện đại, đội ngũ y tế có trình độ cao."
+      },
+      {
+        "name": "Emily Rodriguez",
+        "avatar": "ER",
+        "rating": 5,
+        "review": "Rất hài lòng với chất lượng dịch vụ và sự quan tâm của nhân viên."
+      }
+    ]
+  },
+  "blog": {
+    "title": "Bài viết mới nhất",
+    "description": "Cập nhật những thông tin mới nhất về y tế và sức khỏe",
+    "items": [
+      {
+        "title": "Xu hướng điều trị tiểu đường 2024",
+        "image": "🩺",
+        "excerpt": "Những phương pháp điều trị tiểu đường mới nhất và hiệu quả nhất.",
+        "date": "15/01/2024"
+      },
+      {
+        "title": "Tầm quan trọng của dinh dưỡng trong điều trị ung thư",
+        "image": "🥗",
+        "excerpt": "Vai trò của dinh dưỡng trong việc hỗ trợ điều trị và phục hồi bệnh nhân ung thư.",
+        "date": "12/01/2024"
+      },
+      {
+        "title": "Cải thiện chăm sóc bệnh nhi",
+        "image": "👶",
+        "excerpt": "Cơ sở vật chất hiện đại cho những bệnh nhân nhỏ tuổi nhất.",
+        "date": "10/01/2024"
+      }
+    ]
+  },
+  "finalCta": {
+    "badge": "💪 Đừng để sức khỏe của bạn bị bỏ quên!",
+    "title": "Sức khỏe của bạn là",
+    "subtitle": "Ưu tiên hàng đầu",
+    "description": "Chúng tôi cam kết cung cấp dịch vụ y tế chất lượng cao nhất với đội ngũ chuyên gia giàu kinh nghiệm và công nghệ hiện đại.",
+    "cta": {
+      "primary": "Đặt lịch khám ngay",
+      "secondary": "Tìm hiểu thêm"
+    },
+    "stats": [
+      {
+        "number": "99%",
+        "label": "Hài lòng"
+      },
+      {
+        "number": "24/7",
+        "label": "Hỗ trợ"
+      },
+      {
+        "number": "50+",
+        "label": "Bác sĩ"
+      },
+      {
+        "number": "10+",
+        "label": "Chuyên khoa"
+      }
+    ]
+  }
+}

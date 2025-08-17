@@ -1,0 +1,94 @@
+{
+  "company": {
+    "name": "DượcSĩThư.Com",
+    "tagline": "Kết nối khoa học và truyền thông y tế",
+    "description": "Dịch vụ dược phẩm lâm sàng chuyên nghiệp và viết nội dung y tế dựa trên bằng chứng cho thị trường y tế toàn cầu. Chúng tôi kết nối khoa học với truyền thông.",
+    "social": [
+      {
+        "name": "Facebook",
+        "href": "#",
+        "icon": "Facebook"
+      },
+      {
+        "name": "Twitter",
+        "href": "#",
+        "icon": "Twitter"
+      },
+      {
+        "name": "Instagram",
+        "href": "#",
+        "icon": "Instagram"
+      },
+      {
+        "name": "LinkedIn",
+        "href": "#",
+        "icon": "Linkedin"
+      }
+    ]
+  },
+  "quickLinks": {
+    "title": "Liên kết nhanh",
+    "links": [
+      {
+        "href": "/",
+        "label": "Trang chủ"
+      },
+      {
+        "href": "/products",
+        "label": "Sản phẩm"
+      },
+      {
+        "href": "/about",
+        "label": "Về chúng tôi"
+      },
+      {
+        "href": "/contact",
+        "label": "Liên hệ"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Thông tin liên hệ",
+    "items": [
+      {
+        "type": "Địa chỉ",
+        "value": "123 Đường ABC, Quận 1, TP.HCM",
+        "icon": "MapPin"
+      },
+      {
+        "type": "Email",
+        "value": "info@pharmawebglobal.com",
+        "icon": "Mail"
+      },
+      {
+        "type": "Điện thoại",
+        "value": "0123 456 789",
+        "icon": "Phone"
+      }
+    ]
+  },
+  "newsletter": {
+    "title": "Đăng ký nhận tin tức",
+    "description": "Nhận thông tin mới nhất về dịch vụ dược phẩm lâm sàng và nội dung y tế toàn cầu",
+    "placeholder": "Nhập email của bạn",
+    "button": "Đăng ký"
+  },
+  "bottom": {
+    "copyright": "© 2024 DượcSĩThư.Com. Tất cả quyền được bảo lưu.",
+    "madeWith": "Made with love",
+    "links": [
+      {
+        "href": "/privacy",
+        "label": "Chính sách bảo mật"
+      },
+      {
+        "href": "/terms",
+        "label": "Điều khoản sử dụng"
+      },
+      {
+        "href": "/sitemap",
+        "label": "Sitemap"
+      }
+    ]
+  }
+}

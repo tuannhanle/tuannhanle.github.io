@@ -1,0 +1,228 @@
+{
+  "hero": {
+    "badge": "✍️ Dịch vụ chuyên nghiệp",
+    "title": "Viết nội dung",
+    "subtitle": "y tế",
+    "description": "Dịch vụ viết nội dung y tế chuyên nghiệp, dựa trên bằng chứng khoa học, đáp ứng mọi nhu cầu từ bệnh nhân đến chuyên gia y tế.",
+    "cta": {
+      "primary": "Tư vấn miễn phí",
+      "secondary": "Xem portfolio"
+    }
+  },
+  "services": {
+    "title": "Dịch vụ chuyên sâu",
+    "description": "Chúng tôi cung cấp các dịch vụ viết nội dung y tế toàn diện, đáp ứng mọi nhu cầu của ngành y tế.",
+    "items": [
+      {
+        "title": "Nội dung giáo dục bệnh nhân",
+        "description": "Tạo nội dung giáo dục bệnh nhân dễ hiểu và hữu ích.",
+        "icon": "BookOpen",
+        "features": [
+          "Tài liệu đa ngôn ngữ",
+          "Hướng dẫn trực quan",
+          "Kiểm tra hiểu biết",
+          "Theo dõi tuân thủ"
+        ]
+      },
+      {
+        "title": "Nội dung marketing dược phẩm",
+        "description": "Viết nội dung marketing tuân thủ quy định cho ngành dược phẩm.",
+        "icon": "TrendingUp",
+        "features": [
+          "Tuân thủ FDA/EMA",
+          "Nội dung hấp dẫn",
+          "SEO tối ưu",
+          "Đa kênh marketing"
+        ]
+      },
+      {
+        "title": "Tài liệu lâm sàng",
+        "description": "Viết tài liệu lâm sàng chuyên nghiệp cho bác sĩ và nhân viên y tế.",
+        "icon": "FileText",
+        "features": [
+          "Hướng dẫn điều trị",
+          "Protocol nghiên cứu",
+          "Báo cáo lâm sàng",
+          "Tài liệu đào tạo"
+        ]
+      }
+    ]
+  },
+  "contentTypes": {
+    "title": "Loại nội dung",
+    "description": "Chúng tôi chuyên viết các loại nội dung y tế khác nhau, phù hợp với từng đối tượng mục tiêu.",
+    "items": [
+      {
+        "title": "Nội dung cho bệnh nhân",
+        "description": "Nội dung dễ hiểu, hữu ích cho bệnh nhân và người chăm sóc.",
+        "examples": [
+          "Hướng dẫn sử dụng thuốc",
+          "Thông tin về bệnh lý",
+          "Chế độ ăn uống",
+          "Lối sống lành mạnh"
+        ]
+      },
+      {
+        "title": "Nội dung cho chuyên gia y tế",
+        "description": "Nội dung chuyên sâu, cập nhật cho bác sĩ và nhân viên y tế.",
+        "examples": [
+          "Hướng dẫn điều trị",
+          "Nghiên cứu lâm sàng",
+          "Cập nhật y khoa",
+          "Tài liệu đào tạo"
+        ]
+      },
+      {
+        "title": "Nội dung marketing",
+        "description": "Nội dung marketing tuân thủ quy định cho ngành dược phẩm.",
+        "examples": [
+          "Website y tế",
+          "Social media",
+          "Email marketing",
+          "Tài liệu quảng cáo"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "title": "Quy trình viết nội dung",
+    "description": "Quy trình chuyên nghiệp đảm bảo chất lượng nội dung cao nhất.",
+    "steps": [
+      {
+        "step": "1",
+        "title": "Nghiên cứu",
+        "description": "Nghiên cứu chuyên sâu về chủ đề và đối tượng mục tiêu"
+      },
+      {
+        "step": "2",
+        "title": "Lập kế hoạch",
+        "description": "Xây dựng outline và cấu trúc nội dung chi tiết"
+      },
+      {
+        "step": "3",
+        "title": "Viết nội dung",
+        "description": "Viết nội dung dựa trên bằng chứng khoa học"
+      },
+      {
+        "step": "4",
+        "title": "Review & Edit",
+        "description": "Kiểm tra và chỉnh sửa bởi chuyên gia y tế"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Khách hàng nói gì",
+    "description": "Những phản hồi từ các công ty dược phẩm và tổ chức y tế.",
+    "items": [
+      {
+        "name": "Dr. Sarah Johnson",
+        "position": "Marketing Manager",
+        "company": "Pfizer Vietnam",
+        "content": "DượcSĩThư đã giúp chúng tôi tạo ra những nội dung marketing dược phẩm chất lượng cao, tuân thủ đầy đủ quy định.",
+        "rating": 5
+      },
+      {
+        "name": "Michael Chen",
+        "position": "Content Director",
+        "company": "Roche Pharmaceuticals",
+        "content": "Đội ngũ viết nội dung rất chuyên nghiệp và có hiểu biết sâu về ngành dược phẩm.",
+        "rating": 5
+      },
+      {
+        "name": "Emily Rodriguez",
+        "position": "Medical Affairs",
+        "company": "Novartis",
+        "content": "Nội dung giáo dục bệnh nhân của họ đã giúp chúng tôi cải thiện đáng kể sự hiểu biết của bệnh nhân.",
+        "rating": 5
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Bảng giá dịch vụ",
+    "description": "Lựa chọn gói dịch vụ phù hợp với nhu cầu của bạn.",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "3,000,000",
+        "period": "bài viết",
+        "description": "Dành cho nhu cầu cơ bản",
+        "features": [
+          "Nội dung 500-1000 từ",
+          "Research cơ bản",
+          "1 lần chỉnh sửa",
+          "Delivery 3-5 ngày",
+          "Email support"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Professional",
+        "price": "8,000,000",
+        "period": "bài viết",
+        "description": "Dành cho nhu cầu chuyên nghiệp",
+        "features": [
+          "Nội dung 1000-2000 từ",
+          "Research chuyên sâu",
+          "3 lần chỉnh sửa",
+          "Delivery 2-3 ngày",
+          "SEO optimization",
+          "Medical review"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Liên hệ",
+        "period": "dự án",
+        "description": "Dành cho dự án lớn",
+        "features": [
+          "Nội dung tùy chỉnh",
+          "Research toàn diện",
+          "Chỉnh sửa không giới hạn",
+          "Delivery nhanh",
+          "SEO & Marketing",
+          "Medical review",
+          "Multilingual support"
+        ],
+        "popular": false
+      }
+    ]
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Dịch vụ viết nội dung y tế bao gồm những gì?",
+        "answer": "Dịch vụ bao gồm viết nội dung giáo dục bệnh nhân, nội dung marketing dược phẩm, tài liệu lâm sàng và các loại nội dung y tế khác."
+      },
+      {
+        "question": "Thời gian hoàn thành một bài viết là bao lâu?",
+        "answer": "Thời gian hoàn thành tùy thuộc vào độ phức tạp và yêu cầu cụ thể, thường từ 2-5 ngày cho bài viết cơ bản và 1-2 tuần cho bài viết chuyên sâu."
+      },
+      {
+        "question": "Có đảm bảo tuân thủ quy định dược phẩm không?",
+        "answer": "Có, tất cả nội dung đều được review bởi chuyên gia y tế và tuân thủ đầy đủ quy định FDA, EMA và các quy định địa phương."
+      },
+      {
+        "question": "Có hỗ trợ đa ngôn ngữ không?",
+        "answer": "Có, chúng tôi hỗ trợ viết nội dung bằng nhiều ngôn ngữ bao gồm tiếng Việt, tiếng Anh, tiếng Trung và các ngôn ngữ khác."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Sẵn sàng tạo nội dung y tế chất lượng?",
+    "description": "Liên hệ ngay để được tư vấn miễn phí và nhận báo giá chi tiết cho dịch vụ viết nội dung y tế.",
+    "buttons": [
+      {
+        "label": "Tư vấn miễn phí",
+        "href": "/contact",
+        "primary": true
+      },
+      {
+        "label": "Xem portfolio",
+        "href": "/portfolio",
+        "primary": false
+      }
+    ]
+  }
+}

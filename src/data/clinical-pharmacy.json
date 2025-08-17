@@ -1,0 +1,189 @@
+{
+  "hero": {
+    "badge": "🏥 Dịch vụ chuyên nghiệp",
+    "title": "Dược phẩm",
+    "subtitle": "lâm sàng",
+    "description": "Dịch vụ dược phẩm lâm sàng chuyên nghiệp, dựa trên bằng chứng khoa học, đảm bảo an toàn và hiệu quả điều trị cho bệnh nhân.",
+    "cta": {
+      "primary": "Tư vấn miễn phí",
+      "secondary": "Xem portfolio"
+    }
+  },
+  "services": {
+    "title": "Dịch vụ chuyên sâu",
+    "description": "Chúng tôi cung cấp các dịch vụ dược phẩm lâm sàng toàn diện, đáp ứng mọi nhu cầu của bệnh viện và phòng khám.",
+    "items": [
+      {
+        "title": "Tư vấn thuốc lâm sàng",
+        "description": "Tư vấn chuyên sâu về sử dụng thuốc an toàn và hiệu quả cho bệnh nhân.",
+        "icon": "Stethoscope",
+        "features": [
+          "Đánh giá tương tác thuốc",
+          "Điều chỉnh liều lượng",
+          "Theo dõi tác dụng phụ",
+          "Tối ưu hóa điều trị"
+        ]
+      },
+      {
+        "title": "Quản lý kho dược",
+        "description": "Tối ưu hóa quản lý kho dược và kiểm soát chất lượng thuốc.",
+        "icon": "Package",
+        "features": [
+          "Kiểm soát tồn kho",
+          "Quản lý hạn sử dụng",
+          "Đảm bảo chất lượng",
+          "Tiết kiệm chi phí"
+        ]
+      },
+      {
+        "title": "Giáo dục bệnh nhân",
+        "description": "Tạo tài liệu giáo dục bệnh nhân về sử dụng thuốc an toàn.",
+        "icon": "BookOpen",
+        "features": [
+          "Tài liệu đa ngôn ngữ",
+          "Hướng dẫn trực quan",
+          "Kiểm tra hiểu biết",
+          "Theo dõi tuân thủ"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "title": "Quy trình làm việc",
+    "description": "Quy trình chuyên nghiệp, đảm bảo chất lượng và hiệu quả cao nhất.",
+    "steps": [
+      {
+        "step": "1",
+        "title": "Đánh giá nhu cầu",
+        "description": "Phân tích nhu cầu và yêu cầu cụ thể của khách hàng"
+      },
+      {
+        "step": "2",
+        "title": "Lập kế hoạch",
+        "description": "Xây dựng kế hoạch chi tiết và timeline thực hiện"
+      },
+      {
+        "step": "3",
+        "title": "Thực hiện",
+        "description": "Triển khai dịch vụ theo tiêu chuẩn quốc tế"
+      },
+      {
+        "step": "4",
+        "title": "Đánh giá",
+        "description": "Kiểm tra chất lượng và đo lường hiệu quả"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Khách hàng nói gì",
+    "description": "Những phản hồi từ các bệnh viện và phòng khám đã sử dụng dịch vụ của chúng tôi.",
+    "items": [
+      {
+        "name": "Dr. Sarah Johnson",
+        "position": "Giám đốc Dược",
+        "company": "Singapore General Hospital",
+        "content": "DượcSĩThư đã giúp chúng tôi cải thiện đáng kể chất lượng quản lý thuốc và an toàn bệnh nhân.",
+        "rating": 5
+      },
+      {
+        "name": "Michael Chen",
+        "position": "Trưởng khoa Dược",
+        "company": "Mount Elizabeth Hospital",
+        "content": "Đội ngũ chuyên gia rất chuyên nghiệp và có kinh nghiệm sâu trong lĩnh vực dược phẩm lâm sàng.",
+        "rating": 5
+      },
+      {
+        "name": "Emily Rodriguez",
+        "position": "Quản lý Dược phẩm",
+        "company": "Raffles Medical Group",
+        "content": "Dịch vụ tư vấn thuốc lâm sàng của họ đã giúp chúng tôi giảm thiểu lỗi dược phẩm và cải thiện kết quả điều trị.",
+        "rating": 5
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Bảng giá dịch vụ",
+    "description": "Lựa chọn gói dịch vụ phù hợp với nhu cầu của bạn.",
+    "plans": [
+      {
+        "name": "Cơ bản",
+        "price": "5,000,000",
+        "period": "tháng",
+        "description": "Dành cho phòng khám nhỏ",
+        "features": [
+          "Tư vấn thuốc cơ bản",
+          "Hỗ trợ 8/5",
+          "Báo cáo hàng tháng",
+          "Email support"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Chuyên nghiệp",
+        "price": "15,000,000",
+        "period": "tháng",
+        "description": "Dành cho bệnh viện vừa",
+        "features": [
+          "Tư vấn thuốc toàn diện",
+          "Quản lý kho dược",
+          "Hỗ trợ 24/7",
+          "Báo cáo chi tiết",
+          "Đào tạo nhân viên"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Liên hệ",
+        "period": "tùy chỉnh",
+        "description": "Dành cho bệnh viện lớn",
+        "features": [
+          "Dịch vụ tùy chỉnh",
+          "Tư vấn chuyên sâu",
+          "Hỗ trợ 24/7",
+          "Báo cáo real-time",
+          "Đào tạo toàn diện",
+          "Tích hợp hệ thống"
+        ],
+        "popular": false
+      }
+    ]
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "question": "Dịch vụ dược phẩm lâm sàng bao gồm những gì?",
+        "answer": "Dịch vụ bao gồm tư vấn thuốc lâm sàng, quản lý kho dược, giáo dục bệnh nhân, đánh giá tương tác thuốc và tối ưu hóa điều trị."
+      },
+      {
+        "question": "Thời gian triển khai dịch vụ là bao lâu?",
+        "answer": "Thời gian triển khai tùy thuộc vào quy mô và yêu cầu cụ thể, thường từ 2-4 tuần cho gói cơ bản và 1-2 tháng cho gói chuyên nghiệp."
+      },
+      {
+        "question": "Có hỗ trợ đa ngôn ngữ không?",
+        "answer": "Có, chúng tôi hỗ trợ nhiều ngôn ngữ bao gồm tiếng Việt, tiếng Anh, tiếng Trung và các ngôn ngữ khác theo yêu cầu."
+      },
+      {
+        "question": "Làm thế nào để đảm bảo chất lượng dịch vụ?",
+        "answer": "Chúng tôi tuân thủ các tiêu chuẩn quốc tế như GCP, FDA, EMA và có hệ thống kiểm soát chất lượng nghiêm ngặt."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Sẵn sàng cải thiện dịch vụ dược phẩm?",
+    "description": "Liên hệ ngay để được tư vấn miễn phí và nhận báo giá chi tiết cho dịch vụ dược phẩm lâm sàng.",
+    "buttons": [
+      {
+        "label": "Tư vấn miễn phí",
+        "href": "/contact",
+        "primary": true
+      },
+      {
+        "label": "Xem portfolio",
+        "href": "/portfolio",
+        "primary": false
+      }
+    ]
+  }
+}

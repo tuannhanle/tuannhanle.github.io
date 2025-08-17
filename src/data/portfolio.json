@@ -1,0 +1,197 @@
+{
+  "hero": {
+    "badge": "🌍 Portfolio toàn cầu",
+    "title": "Dự án đã thực hiện",
+    "subtitle": "trên toàn thế giới",
+    "description": "Khám phá các dự án dược phẩm lâm sàng và viết nội dung y tế chuyên nghiệp mà chúng tôi đã thực hiện cho khách hàng toàn cầu.",
+    "stats": [
+      {
+        "number": "500+",
+        "label": "Dự án thành công"
+      },
+      {
+        "number": "50+",
+        "label": "Quốc gia"
+      },
+      {
+        "number": "200+",
+        "label": "Khách hàng"
+      },
+      {
+        "number": "5+",
+        "label": "Năm kinh nghiệm"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "value": "all",
+      "label": "Tất cả"
+    },
+    {
+      "value": "clinical",
+      "label": "Dược phẩm lâm sàng"
+    },
+    {
+      "value": "content",
+      "label": "Nội dung y tế"
+    },
+    {
+      "value": "research",
+      "label": "Nghiên cứu"
+    },
+    {
+      "value": "education",
+      "label": "Giáo dục"
+    },
+    {
+      "value": "consulting",
+      "label": "Tư vấn"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Hướng dẫn điều trị tiểu đường",
+      "slug": "diabetes-guidelines",
+      "description": "Phát triển hướng dẫn điều trị tiểu đường toàn diện cho bệnh viện đa khoa quốc tế.",
+      "image": "🩺",
+      "location": "Singapore",
+      "year": "2024",
+      "category": "clinical",
+      "technologies": ["GCP", "FDA", "EMA", "Clinical Trials"],
+      "results": [
+        "Giảm 30% biến chứng tiểu đường",
+        "Cải thiện tuân thủ điều trị 45%",
+        "Tiết kiệm chi phí điều trị 25%"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Nội dung giáo dục bệnh nhân ung thư",
+      "slug": "cancer-education",
+      "description": "Tạo nội dung giáo dục bệnh nhân ung thư đa ngôn ngữ cho tổ chức y tế toàn cầu.",
+      "image": "📚",
+      "location": "USA",
+      "year": "2024",
+      "category": "content",
+      "technologies": ["Medical Writing", "Patient Education", "Multilingual"],
+      "results": [
+        "Tăng hiểu biết bệnh nhân 60%",
+        "Giảm lo lắng bệnh nhân 40%",
+        "Cải thiện tuân thủ điều trị 35%"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Nghiên cứu thuốc mới cho tim mạch",
+      "slug": "cardiovascular-research",
+      "description": "Tham gia nghiên cứu và phát triển thuốc mới điều trị bệnh tim mạch.",
+      "image": "💊",
+      "location": "Germany",
+      "year": "2023",
+      "category": "research",
+      "technologies": ["Clinical Research", "Drug Development", "Phase III"],
+      "results": [
+        "Hoàn thành thử nghiệm lâm sàng Phase III",
+        "Đạt hiệu quả điều trị 85%",
+        "Được FDA phê duyệt"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Chương trình đào tạo dược sĩ",
+      "slug": "pharmacist-training",
+      "description": "Thiết kế chương trình đào tạo dược sĩ lâm sàng cho hệ thống bệnh viện.",
+      "image": "👨‍⚕️",
+      "location": "Australia",
+      "year": "2023",
+      "category": "education",
+      "technologies": ["E-learning", "Clinical Training", "Assessment"],
+      "results": [
+        "Đào tạo 200+ dược sĩ",
+        "Cải thiện kỹ năng lâm sàng 70%",
+        "Giảm lỗi dược phẩm 50%"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Tư vấn quản lý thuốc bệnh viện",
+      "slug": "hospital-pharmacy",
+      "description": "Tư vấn tối ưu hóa quản lý thuốc và kho dược cho bệnh viện lớn.",
+      "image": "🏥",
+      "location": "Japan",
+      "year": "2023",
+      "category": "consulting",
+      "technologies": ["Pharmacy Management", "Inventory Control", "Quality Assurance"],
+      "results": [
+        "Tiết kiệm chi phí thuốc 20%",
+        "Giảm thời gian chờ thuốc 60%",
+        "Cải thiện an toàn thuốc 80%"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Nội dung marketing dược phẩm",
+      "slug": "pharma-marketing",
+      "description": "Viết nội dung marketing dược phẩm cho công ty dược phẩm đa quốc gia.",
+      "image": "📝",
+      "location": "UK",
+      "year": "2023",
+      "category": "content",
+      "technologies": ["Medical Marketing", "Regulatory Compliance", "Digital Content"],
+      "results": [
+        "Tăng nhận diện thương hiệu 40%",
+        "Cải thiện engagement 65%",
+        "Tuân thủ quy định 100%"
+      ]
+    }
+  ],
+  "testimonials": {
+    "badge": "💬 Đánh giá từ khách hàng",
+    "title": "Khách hàng nói gì về chúng tôi",
+    "description": "Những phản hồi từ các chuyên gia y tế và công ty dược phẩm hàng đầu thế giới.",
+    "items": [
+      {
+        "name": "Dr. Sarah Johnson",
+        "position": "Giám đốc Y khoa",
+        "company": "Singapore General Hospital",
+        "avatar": "SJ",
+        "rating": 5,
+        "content": "DượcSĩThư đã giúp chúng tôi cải thiện đáng kể chất lượng điều trị bệnh nhân. Họ có chuyên môn sâu và hiểu rõ nhu cầu của chúng tôi."
+      },
+      {
+        "name": "Michael Chen",
+        "position": "Trưởng phòng Dược",
+        "company": "Pfizer Global",
+        "avatar": "MC",
+        "rating": 5,
+        "content": "Đội ngũ chuyên gia của DượcSĩThư rất chuyên nghiệp. Họ đã giúp chúng tôi phát triển nội dung y tế chất lượng cao cho thị trường toàn cầu."
+      },
+      {
+        "name": "Emily Rodriguez",
+        "position": "Quản lý Dự án",
+        "company": "WHO",
+        "avatar": "ER",
+        "rating": 5,
+        "content": "Chúng tôi rất hài lòng với dịch vụ của DượcSĩThư. Họ đã tạo ra những tài liệu giáo dục bệnh nhân xuất sắc cho các nước đang phát triển."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Sẵn sàng hợp tác toàn cầu?",
+    "description": "Hãy để chúng tôi giúp bạn kết nối khoa học với truyền thông y tế. Cùng nhau tạo ra những dự án xuất sắc cho thị trường y tế toàn cầu.",
+    "buttons": [
+      {
+        "label": "Liên hệ ngay",
+        "href": "/contact",
+        "icon": "ExternalLink"
+      },
+      {
+        "label": "Tải portfolio PDF",
+        "href": "#",
+        "icon": "FileText"
+      }
+    ]
+  }
+}
